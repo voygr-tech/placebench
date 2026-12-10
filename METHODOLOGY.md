@@ -165,6 +165,8 @@ for name in ["Dots", "Gemini Tasks", "Muse", "Hark", "Claude Duet", "Ask Maps", 
 - This is one run, in December 2026. Consumer assistants change often.
 - An LLM grades the answers. We cross-checked it with a model from another vendor, but its grades aren't human grades, and no person graded answers blind this round. The judge is a Claude model, and one of the assistants, Claude Duet, is built on Claude.
 - The 20 repeated questions are a small sample, and Poke's repeats ran on a different plan from its first answers.
+- Asking a question again can change its grade. Across the ten assistants, 71 of the 400 repeat answers got a different grade from the first answer to the same question (18%).
+- We changed the grading rules between rounds. Under December's rules, November's answers score 2 to 4 points higher for each of November's six assistants, so 2 to 4 points of each one's change since November come from our grading.
 - Replacing questions that all five personal assistants answered correctly in November lowers every absolute score. Five of December's assistants weren't part of that filter.
 - November's keys were public before this round. The check on 30 unpublished questions can't rule out that an assistant read them.
 - We wrote the keys before 14 December from what the sources published for that week, and didn't re-check them during the week.

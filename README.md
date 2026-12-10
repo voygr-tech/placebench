@@ -31,7 +31,7 @@ Read the [write-up on our blog](https://voygr.tech/placebench).
 
 Dots, Gemini Tasks and Muse can't be separated from each other. Neither can Muse, Hark, Claude Duet, Ask Maps and Grok Bot, so Muse sits in both groups. Fo, Instinct and Poke are behind the other seven at 95% confidence, though Ask Maps' lead over Fo only just clears that line. 28 of the 45 pairs are separated.
 
-On nearly the same questions in November, Dots scored 92, Muse 83, Claude Duet 79, Instinct 76, Grok Bot 73 and Ask Maps 49.
+On nearly the same questions in November, Dots scored 92, Muse 83, Claude Duet 79, Instinct 76, Grok Bot 73 and Ask Maps 49. We graded November's answers again under December's rules. All six gained 2 to 4 points that way, so 2 to 4 points of each one's change since November come from our grading.
 
 ![PlaceBench: right on the first try, and right all three times](assets/2026-12/first-vs-three.png)
 
@@ -111,6 +111,7 @@ Every grade for the 150 questions is in `data/2026-12/grades.jsonl`, so you can 
 - This is one run, in December 2026. Assistants change.
 - The keys hold for the week the questions name. Hours and timetables move after that.
 - 20 repeated questions is a small sample. Instinct keeps one continuous conversation and Dots keeps memory between chats, so their repeats can draw on earlier answers.
+- Asking a question again can change its grade. Across the ten assistants, 71 of the 400 repeat answers got a different grade from the first answer to the same question (18%).
 - Gemini Tasks, Hark and Poke changed plan during the run. METHODOLOGY.md lists each assistant's plan.
 - November's questions and keys were public before this round. We also asked 30 questions we haven't published. For every assistant, its interval on those 30 overlaps its interval on the 30 published questions they mirror. That doesn't show either way whether an assistant read our keys.
 - An LLM grades the answers. We cross-checked it with a model from another vendor, but its grades are not human grades, and no person graded answers blind this round. The judge is a Claude model, and one of the assistants, Claude Duet, is built on Claude.
