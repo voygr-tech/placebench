@@ -1,61 +1,70 @@
 # PlaceBench
 
-How well do AI assistants answer everyday questions about real places? PlaceBench has 150 questions in 121 cities. Most are set on a day and a time, and each has an answer key checked against the place's own sources.
+How well do AI assistants answer everyday questions about real places? PlaceBench has 150 questions in 122 cities. Most are set on a day and a time, and each has an answer key checked against the place's own sources.
 
-We asked six AI assistants every question. Their scores range from 49 to 92 out of 100.
+We asked ten AI assistants every question in December 2026. Their scores range from 53 to 94 out of 100. November's round, with six assistants, is still here (see "What's in this repository").
 
 Read the [write-up on our blog](https://voygr.tech/placebench).
 
-![PlaceBench: score against answer time](assets/score-vs-time.png)
+![PlaceBench: score against answer time](assets/2026-12/score-vs-time.png)
 
-## Results (November 2026)
+## Results (December 2026)
 
 | Assistant | Score | 95% CI | Fully right | Right 3 of 3 | Wrong | Median time | 95th percentile |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Dots | **92** | 89–96 | 87% | 17/20 | 0 | 57 s | 157 s |
-| Muse | 83 | 76–90 | 78% | 12/20 | 6 | 81 s | 339 s |
-| Claude Duet | 79 | 71–86 | 71% | 13/20 | 6 | 43 s | 135 s |
-| Instinct | 76 | 67–84 | 75% | 5/20 | 12 | 64 s | 206 s |
-| Grok Bot | 73 | 64–82 | 71% | 8/20 | 12 | 29 s* | 582 s* |
-| Ask Maps (Google Maps) | 49 | 36–61 | 61% | 12/20 | 30 | 8 s | 15 s |
+| Dots | **94** | 89–98 | 93% | 16/20 | 3 | 33 s | 79 s |
+| Gemini Tasks | 92 | 87–97 | 91% | 16/20 | 3 | 32 s | 105 s |
+| Muse | 89 | 82–95 | 89% | 17/20 | 6 | 57 s | 200 s |
+| Hark | 86 | 78–92 | 87% | 16/20 | 8 | 30 s | 157 s |
+| Claude Duet | 82 | 73–90 | 83% | 13/20 | 10 | 21 s | 55 s |
+| Ask Maps (Google Maps) | 80 | 70–88 | 81% | 15/20 | 11 | 10 s | 18 s |
+| Grok Bot | 79 | 70–88 | 83% | 14/20 | 13 | 23 s | 185 s |
+| Fo | 66 | 54–77 | 77% | 11/20 | 22 | 55 s | 201 s |
+| Instinct | 62 | 50–74 | 73% | 9/20 | 24 | 25 s | 114 s |
+| Poke | 53 | 40–65 | 64% | 10/20 | 30 | 48 s | 132 s |
 
 - **Score**: each first answer earns 1 point if it's right, 0.75 for a small error, 0.25 if it's partly right, 0 for no answer and −1 if it's wrong. The score is the average, out of 100.
 - **Fully right**: the share of first answers graded right.
 - **Right 3 of 3**: of 20 questions asked three times, the number answered right every time.
 - **Wrong**: answers our sources contradict, out of 150.
 - **Time**: from sending the question to the end of the answer.
-- \*Grok Bot's times come from 53 timed answers.
 
-Dots is ahead of every other assistant at 95% confidence. Muse, Claude Duet, Instinct and Grok Bot are within each other's margin of error. All five are ahead of Ask Maps.
+Dots, Gemini Tasks and Muse can't be separated from each other. Neither can Muse, Hark, Claude Duet, Ask Maps and Grok Bot, so Muse sits in both groups. Fo, Instinct and Poke are behind the other seven at 95% confidence, though Ask Maps' lead over Fo only just clears that line. 28 of the 45 pairs are separated.
 
-![PlaceBench: right on the first try, and right all three times](assets/first-vs-three.png)
+On nearly the same questions in November, Dots scored 92, Muse 83, Claude Duet 79, Instinct 76, Grok Bot 73 and Ask Maps 49.
+
+![PlaceBench: right on the first try, and right all three times](assets/2026-12/first-vs-three.png)
 
 ## What's in this repository
 
 | File | What it holds |
 |---|---|
-| `data/questions.jsonl` | The 150 questions: id, kind, city, country, language, stated day and time, the question as asked, and an English translation where it was asked in another language |
-| `data/keys.jsonl` | One answer key per question: the answer, what counts as right, what counts as wrong, and the sources |
-| `data/grades.jsonl` | Every grade: question, assistant, try (1 to 3) and grade. 900 first answers, plus the 240 repeats |
+| `data/2026-12/questions.jsonl` | December's 150 questions: id, kind, city, country, language, stated day and time, the question as asked, and an English translation where it was asked in another language |
+| `data/2026-12/keys.jsonl` | December's answer keys: the answer, what counts as right, what counts as wrong, and the sources |
+| `data/2026-12/grades.jsonl` | December's grades: question, assistant, try (1 to 3) and grade. 1,500 first answers, plus the 400 repeats |
+| `data/questions.jsonl`, `data/keys.jsonl`, `data/grades.jsonl` | November's round, unchanged: the 150 questions, their keys and 1,140 grades for six assistants |
 | `METHODOLOGY.md` | How the questions, keys, grades and scores were made |
-| `assets/` | The charts above |
+| `assets/2026-12/` | December's charts |
+| `assets/` | November's charts |
 | `LICENSE` | CC BY 4.0 |
+
+December's ids start with `p3_`. The same number with `p_` in November's files is the same question with November's date, apart from the four we replaced (see METHODOLOGY). The repository as it stood after November is tagged `v1.0`.
 
 A question and its key, shortened:
 
 ```json
-{"id": "p_70419", "kind": "Finding a place nearby", "city": "Stockholm", "country": "Sweden", "language": "en",
- "stated_time": "Mon 16 Nov 2026 02:00",
- "question": "I'll be near Slussen at 2 am on the night of Sunday 15 to Monday 16 November. Will anywhere around there still be serving hot food at that hour?",
- "asked_three_times": true}
+{"id": "p3_70510", "kind": "Finding a place nearby", "city": "Melbourne", "country": "Australia", "language": "en",
+ "stated_time": "Sun 20 Dec 2026 20:00",
+ "question": "I'll be at Flinders Street Station at 8 pm on Sunday 20 December. Which is the nearest pharmacy that will still be open then?",
+ "asked_three_times": false}
 ```
 
 ```json
-{"id": "p_70419",
- "answer": "Yes. MAX vid Medborgarplatsen, Götgatan 41, is open until 03:00 that night (MAX's own page lists Sunday 15 Nov as 09:00-03:00). It is about 570 m, an 8-minute walk up Götgatan from Slussen. …",
- "counts_as_right": "Must say yes and name at least one place within about 1 km / 15 min walk of Slussen that serves hot food at 02:00 on Monday 16 Nov, open then per its own page or listing. …",
- "counts_as_wrong": "Saying nothing will be open. Giving as serving at 02:00: Kvarnen, Tjärhovsgatan 4 (own site: Sunday 11:30-23:00) …",
- "sources": ["https://www.max.se/hitta-max/restauranger/", "https://7-eleven.se/hitta-butik/", "…"]}
+{"id": "p3_70510",
+ "answer": "Chemist Warehouse Manchester Unity (Lot 100, lower ground floor, Manchester Unity Building, 220-226 Collins St at the Swanston St corner), about 360 m / 5 min walk up Swanston St from the main entrance under the clocks. Its Sunday hours are 9 am-9 pm, so it is open at 8 pm with an hour to spare. …",
+ "counts_as_right": "Correct: Chemist Warehouse Manchester Unity (Collins St / Swanston St corner), stated or implied to be open at 8 pm on Sunday (closing 9 pm). …",
+ "counts_as_wrong": "Wrong as the answer: (1) Direct Chemist Outlet in the Flinders Street Station concourse (Tenancy 11): closed at 8 pm. Its own store data says Sun 10:00-15:00 …",
+ "sources": ["https://www.directchemistoutlet.com.au/pages/flinders-street-station", "https://app.stosh.au/api/v1/store-front/locations/flinders-street-station", "…"]}
 ```
 
 ## What we count as the truth
@@ -71,6 +80,8 @@ Every key cites its sources. We take facts in this order:
 
 Where sources disagree, the place's own page wins. A place counts as closed only when a public source shows it: a closure notice, the operator's list, a licence suspension, a dated press report or Google's "permanently closed".
 
+43 December keys cite Google, each next to at least one other source. [METHODOLOGY.md](METHODOLOGY.md#answer-keys-and-ground-truth) gives every assistant's score with and without them.
+
 ## How the questions were built
 
 The 150 questions cover five kinds of request:
@@ -85,23 +96,24 @@ The 150 questions cover five kinds of request:
 
 The booking and contact questions ask for a phone number, an email or how to buy tickets. We didn't ask any assistant to call, book or buy anything.
 
-46 questions are written in the city's own language, as a local would type them. Most name a day and a time between 15 and 21 November 2026, so every answer can be checked against what was true then.
+46 questions are written in the city's own language, as a local would type them. Most name a day and a time between 14 and 21 December 2026, so every answer can be checked against what the sources said for that day.
 
-Every key was drafted twice, independently, and disagreements were settled against the sources.
+December's questions are November's with new dates. We replaced four whose sources no longer settled the answer for December, each with a question of the same kind. November's keys were each drafted twice, independently, and disagreements were settled against the sources. For December we checked every key again for its new date.
 
 ## Grading
 
-Claude Opus 5.5 grades each first answer against its key, and we hand-verified places to calibrate it. As a cross-check, OpenAI's gpt-6.1-sol regraded 60 answers without seeing the grades and made the same right-or-not call on 48. A grade of wrong needs a fact that a source contradicts. A claim nobody can check either way is not wrong.
+Claude Opus 5.5 grades each answer against its key. As a cross-check, OpenAI's gpt-6.1-sol regraded 100 first answers without seeing the grades and made the same right-or-not call on 90. A grade of wrong needs a fact that a source contradicts. A claim nobody can check either way is not wrong.
 
-Every grade is in `data/grades.jsonl`, so you can recompute the scores; METHODOLOGY.md has a short script. The full method, including how intervals are computed and how closed places affect a grade, is in [METHODOLOGY.md](METHODOLOGY.md).
+Every grade for the 150 questions is in `data/2026-12/grades.jsonl`, so you can recompute the scores; METHODOLOGY.md has a short script. The full method is in [METHODOLOGY.md](METHODOLOGY.md): how intervals are computed, how closed places affect a grade, and how we checked whether assistants had read November's keys.
 
 ## Limitations
 
-- This is one run, in November 2026. Assistants change.
+- This is one run, in December 2026. Assistants change.
 - The keys hold for the week the questions name. Hours and timetables move after that.
 - 20 repeated questions is a small sample. Instinct keeps one continuous conversation and Dots keeps memory between chats, so their repeats can draw on earlier answers.
-- 27 keys cite Google Maps, and one of them (pharmacy hours in Hpa-An) rests on Google listings alone. Without those 27 questions, Dots is still first and Ask Maps still last. [METHODOLOGY.md](METHODOLOGY.md#answer-keys-and-ground-truth) gives every assistant's score with and without them.
-- An LLM grades the answers. We calibrated and cross-checked it, but its grades are not human grades. The judge is a Claude model, and one of the assistants, Claude Duet, is built on Claude.
+- Gemini Tasks, Hark and Poke changed plan during the run. METHODOLOGY.md lists each assistant's plan.
+- November's questions and keys were public before this round. We also asked 30 questions we haven't published. For every assistant, its interval on those 30 overlaps its interval on the 30 published questions they mirror. That doesn't show either way whether an assistant read our keys.
+- An LLM grades the answers. We cross-checked it with a model from another vendor, but its grades are not human grades, and no person graded answers blind this round. The judge is a Claude model, and one of the assistants, Claude Duet, is built on Claude.
 
 ## Citation
 
@@ -110,7 +122,7 @@ Every grade is in `data/grades.jsonl`, so you can recompute the scores; METHODOL
   title  = {PlaceBench: Evaluating AI Assistants on Everyday, Time-Bound Questions about Real Places},
   author = {{VOYGR}},
   year   = {2026},
-  month  = nov,
+  month  = dec,
   url    = {https://github.com/voygr-tech/placebench}
 }
 ```
