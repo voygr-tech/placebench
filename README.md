@@ -80,7 +80,7 @@ Every key cites its sources. We take facts in this order:
 
 Where sources disagree, the place's own page wins. A place counts as closed only when a public source shows it: a closure notice, the operator's list, a licence suspension, a dated press report or Google's "permanently closed".
 
-43 December keys cite Google, each next to at least one other source. [METHODOLOGY.md](METHODOLOGY.md#answer-keys-and-ground-truth) gives every assistant's score with and without them.
+42 December keys cite Google, each next to at least one other source. [METHODOLOGY.md](METHODOLOGY.md#answer-keys-and-ground-truth) gives every assistant's score with and without them.
 
 ## How the questions were built
 

@@ -44,13 +44,13 @@ Facts come from sources in this order:
 
 Where sources disagree, the place's own page wins.
 
-43 keys cite Google (a Maps listing, Google's place data or transit directions), each next to at least one other source. Points with and without those 43 questions:
+42 keys cite Google (a Maps listing, Google's place data or transit directions), each next to at least one other source. Points with and without those 42 questions:
 
 | | Dots | Gemini Tasks | Muse | Hark | Claude Duet | Ask Maps | Grok Bot | Fo | Instinct | Poke |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | All 150 questions | 94 | 92 | 89 | 86 | 82 | 80 | 79 | 66 | 62 | 53 |
-| Without the 43 | 96 | 96 | 93 | 89 | 87 | 83 | 83 | 68 | 73 | 52 |
-| Only the 43 | 87 | 83 | 79 | 77 | 69 | 70 | 69 | 62 | 35 | 53 |
+| Without the 42 | 97 | 96 | 93 | 89 | 87 | 83 | 84 | 68 | 74 | 51 |
+| Only the 42 | 87 | 82 | 79 | 77 | 68 | 70 | 68 | 61 | 34 | 57 |
 
 The same three lead and the same three trail either way.
 
@@ -170,7 +170,7 @@ for name in ["Dots", "Gemini Tasks", "Muse", "Hark", "Claude Duet", "Ask Maps", 
 - Replacing questions that all five personal assistants answered correctly in November lowers every absolute score. Five of December's assistants weren't part of that filter.
 - November's keys were public before this round. The check on 30 unpublished questions can't rule out that an assistant read them.
 - We wrote the keys before 14 December from what the sources published for that week, and didn't re-check them during the week.
-- 43 keys cite Google (see Answer keys).
+- 42 keys cite Google (see Answer keys).
 
 ## Citation
 
