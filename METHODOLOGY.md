@@ -48,15 +48,15 @@ Where sources disagree, the place's own page wins.
 
 | | Dots | Gemini Tasks | Muse | Hark | Claude Duet | Ask Maps | Grok Bot | Fo | Instinct | Poke |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| All 150 questions | 94 | 92 | 89 | 86 | 82 | 80 | 79 | 66 | 62 | 53 |
-| Without the 42 | 97 | 96 | 93 | 89 | 87 | 83 | 84 | 68 | 74 | 51 |
+| All 150 questions | 93 | 92 | 88 | 85 | 81 | 79 | 79 | 66 | 62 | 53 |
+| Without the 42 | 96 | 95 | 92 | 88 | 86 | 83 | 83 | 67 | 73 | 51 |
 | Only the 42 | 87 | 82 | 79 | 77 | 68 | 70 | 68 | 61 | 34 | 57 |
 
 The same three lead and the same three trail either way.
 
 Walking and driving distances and times come from OpenStreetMap routing (OSRM). Public transport comes from the operator's timetable, and from Google Maps transit directions for a door-to-door time. Keys allow a margin around a time or distance, usually about 20% or a few minutes, stated in the key.
 
-November's keys were drafted twice, independently, by research agents with web access, and disagreements were settled against the sources. For December every key was read again from its sources for the new date: hours, holidays and the place's own notices. During grading, the graders flagged keys that an official page showed wrong or incomplete, and three Claude reviewers checked each claim at its source. In 11 keys a fact was wrong or the key contradicted itself; we fixed them and graded every answer to those 11 questions again. Other keys only gained places that also count as right, or more examples of wrong answers, so no grade changed. The keys hold for the week the questions name; hours and timetables move after that.
+November's keys were drafted twice, independently, by research agents with web access, and disagreements were settled against the sources. For December every key was read again from its sources for the new date: hours, holidays and the place's own notices. During grading, the graders flagged keys that an official page showed wrong or incomplete, and three Claude reviewers checked each claim at its source. In 12 keys a fact was wrong or the key contradicted itself; we fixed them and graded every answer to those 12 questions again. Other keys only gained places that also count as right, or more examples of wrong answers, so no grade changed. The keys hold for the week the questions name; hours and timetables move after that.
 
 ## Closed and moved places
 

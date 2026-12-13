@@ -2,7 +2,7 @@
 
 How well do AI assistants answer everyday questions about real places? PlaceBench has 150 questions in 122 cities. Most are set on a day and a time, and each has an answer key checked against the place's own sources.
 
-We asked ten AI assistants every question in December 2026. Their scores range from 53 to 94 out of 100. November's round, with six assistants, is still here (see "What's in this repository").
+We asked ten AI assistants every question in December 2026. Their scores range from 53 to 93 out of 100. November's round, with six assistants, is still here (see "What's in this repository").
 
 Read the [write-up on our blog](https://voygr.tech/placebench).
 
@@ -12,15 +12,15 @@ Read the [write-up on our blog](https://voygr.tech/placebench).
 
 | Assistant | Score | 95% CI | Fully right | Right 3 of 3 | Wrong | Median time | 95th percentile |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Dots | **94** | 89–98 | 93% | 16/20 | 3 | 33 s | 79 s |
-| Gemini Tasks | 92 | 87–97 | 91% | 16/20 | 3 | 32 s | 105 s |
-| Muse | 89 | 82–95 | 89% | 17/20 | 6 | 57 s | 200 s |
-| Hark | 86 | 78–92 | 87% | 16/20 | 8 | 30 s | 157 s |
-| Claude Duet | 82 | 73–90 | 83% | 13/20 | 10 | 21 s | 55 s |
-| Ask Maps (Google Maps) | 80 | 70–88 | 81% | 15/20 | 11 | 10 s | 18 s |
-| Grok Bot | 79 | 70–88 | 83% | 14/20 | 13 | 23 s | 185 s |
-| Fo | 66 | 54–77 | 77% | 11/20 | 22 | 55 s | 201 s |
-| Instinct | 62 | 50–74 | 73% | 9/20 | 24 | 25 s | 114 s |
+| Dots | **93** | 88–98 | 93% | 16/20 | 3 | 33 s | 79 s |
+| Gemini Tasks | 92 | 86–96 | 90% | 16/20 | 3 | 32 s | 105 s |
+| Muse | 88 | 81–94 | 88% | 17/20 | 6 | 57 s | 200 s |
+| Hark | 85 | 77–92 | 87% | 16/20 | 8 | 30 s | 157 s |
+| Claude Duet | 81 | 72–89 | 83% | 13/20 | 10 | 21 s | 55 s |
+| Ask Maps (Google Maps) | 79 | 70–87 | 80% | 15/20 | 11 | 10 s | 18 s |
+| Grok Bot | 79 | 69–87 | 83% | 14/20 | 13 | 23 s | 185 s |
+| Fo | 66 | 53–76 | 76% | 11/20 | 22 | 55 s | 201 s |
+| Instinct | 62 | 50–73 | 73% | 9/20 | 24 | 25 s | 114 s |
 | Poke | 53 | 40–65 | 64% | 10/20 | 30 | 48 s | 132 s |
 
 - **Score**: each first answer earns 1 point if it's right, 0.75 for a small error, 0.25 if it's partly right, 0 for no answer and −1 if it's wrong. The score is the average, out of 100.

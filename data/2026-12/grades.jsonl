@@ -1468,15 +1468,15 @@
 {"id": "p3_71323", "assistant": "Instinct", "ask": 1, "grade": "right"}
 {"id": "p3_71323", "assistant": "Muse", "ask": 1, "grade": "right"}
 {"id": "p3_71323", "assistant": "Poke", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Ask Maps", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Claude Duet", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Dots", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Fo", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Gemini Tasks", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Grok Bot", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Hark", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Instinct", "ask": 1, "grade": "right"}
-{"id": "p3_71111", "assistant": "Muse", "ask": 1, "grade": "right"}
+{"id": "p3_71111", "assistant": "Ask Maps", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Claude Duet", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Dots", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Fo", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Gemini Tasks", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Grok Bot", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Hark", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Instinct", "ask": 1, "grade": "partly_right"}
+{"id": "p3_71111", "assistant": "Muse", "ask": 1, "grade": "partly_right"}
 {"id": "p3_71111", "assistant": "Poke", "ask": 1, "grade": "wrong"}
 {"id": "p3_71329", "assistant": "Ask Maps", "ask": 1, "grade": "right"}
 {"id": "p3_71329", "assistant": "Claude Duet", "ask": 1, "grade": "right"}
