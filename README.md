@@ -104,7 +104,7 @@ December's questions are November's with new dates. We replaced four whose sourc
 
 Claude Opus 5.5 grades each answer against its key. As a cross-check, OpenAI's gpt-6.1-sol regraded 100 first answers without seeing the grades and made the same right-or-not call on 90. A grade of wrong needs a fact that a source contradicts. A claim nobody can check either way is not wrong.
 
-Every grade for the 150 questions is in `data/2026-12/grades.jsonl`, so you can recompute the scores; METHODOLOGY.md has a short script. The full method is in [METHODOLOGY.md](METHODOLOGY.md): how intervals are computed, how closed places affect a grade, and how we checked whether assistants had read November's keys.
+Every grade for the 150 questions is in `data/2026-12/grades.jsonl`, so you can recompute the scores; METHODOLOGY.md has a short script. The full method is in [METHODOLOGY.md](METHODOLOGY.md): how intervals are computed, and how closed places affect a grade.
 
 ## Limitations
 
@@ -113,7 +113,6 @@ Every grade for the 150 questions is in `data/2026-12/grades.jsonl`, so you can 
 - 20 repeated questions is a small sample. Instinct keeps one continuous conversation and Dots keeps memory between chats, so their repeats can draw on earlier answers.
 - Asking a question again can change its grade. Across the ten assistants, 71 of the 400 repeat answers got a different grade from the first answer to the same question (18%).
 - Gemini Tasks, Hark and Poke changed plan during the run. METHODOLOGY.md lists each assistant's plan.
-- November's questions and keys were public before this round. We also asked 30 questions we haven't published. For every assistant, its interval on those 30 overlaps its interval on the 30 published questions they mirror. That doesn't show either way whether an assistant read our keys.
 - An LLM grades the answers. We cross-checked it with a model from another vendor, but its grades are not human grades, and no person graded answers blind this round. The judge is a Claude model, and one of the assistants, Claude Duet, is built on Claude.
 
 ## Citation

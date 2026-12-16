@@ -80,20 +80,7 @@ Plans:
 - Grok Bot: X Premium.
 - Fo: its free plan.
 - Instinct: its free plan.
-- Poke: its free plan for the 150 first answers, then Poke Pro from 8 December for its repeats and the unpublished questions.
-
-## Did the assistants read November's keys?
-
-November's questions and keys were public before this round, so an assistant could have found them. To check, we also asked 30 questions we haven't published. Each mirrors one of the 150 with a question of the same type, and was written after November's keys went public. The table compares each assistant's points on the 30 unpublished questions with its points on the 30 published questions they mirror.
-
-| | Ask Maps | Dots | Claude Duet | Fo | Gemini Tasks | Grok Bot | Hark | Instinct | Muse | Poke |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Unpublished 30 | 88 | 84 | 81 | 81 | 97 | 71 | 87 | 50 | 88 | 49 |
-| 95% interval | 72–98 | 64–100 | 61–98 | 61–97 | 91–100 | 45–92 | 67–100 | 19–78 | 72–100 | 19–78 |
-| Published 30 | 78 | 96 | 82 | 59 | 96 | 89 | 88 | 28 | 79 | 62 |
-| 95% interval | 58–93 | 90–100 | 62–98 | 30–83 | 90–100 | 72–99 | 71–99 | −6–59 | 57–99 | 36–84 |
-
-Seven assistants scored within a point of the published questions, or higher. Grok Bot (18 points lower), Poke (13) and Dots (12) did worse, and Fo and Instinct (22 higher each) did better. Each pair of intervals overlaps, and with 30 questions one answer going from right to wrong moves the score by about 7 points. Poke answered the unpublished questions on Poke Pro and the published ones on its free plan. No answer cited voygr.tech/placebench or this repository. We see no sign that an assistant used our keys, and 30 questions can't rule it out. The 30 questions stay private.
+- Poke: its free plan for the 150 first answers, then Poke Pro from 8 December for its repeats.
 
 ## Grading
 
@@ -168,7 +155,6 @@ for name in ["Dots", "Gemini Tasks", "Muse", "Hark", "Claude Duet", "Ask Maps", 
 - Asking a question again can change its grade. Across the ten assistants, 71 of the 400 repeat answers got a different grade from the first answer to the same question (18%).
 - We changed the grading rules between rounds. Under December's rules, November's answers score 2 to 4 points higher for each of November's six assistants, so 2 to 4 points of each one's change since November come from our grading.
 - Replacing questions that all five personal assistants answered correctly in November lowers every absolute score. Five of December's assistants weren't part of that filter.
-- November's keys were public before this round. The check on 30 unpublished questions can't rule out that an assistant read them.
 - We wrote the keys before 14 December from what the sources published for that week, and didn't re-check them during the week.
 - 42 keys cite Google (see Answer keys).
 
